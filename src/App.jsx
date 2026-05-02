@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import './App.css'
 import IntroBannerPage from './pages/IntroBannerPage'
-
 function App() {
   return (
     <>
